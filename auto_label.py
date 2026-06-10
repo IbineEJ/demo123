@@ -51,3 +51,5 @@ for img_name in os.listdir(image_folder):
                 f.write(f"0 {cx} {cy} {bw} {bh}\n")
 
 print("✅ Label generation DONE")
+
+print("Finally done")
